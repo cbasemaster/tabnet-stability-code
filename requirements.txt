@@ -1,0 +1,8 @@
+entmax
+matplotlib
+numpy
+pandas
+pytorch-tabnet
+scikit-learn
+scipy
+torch
